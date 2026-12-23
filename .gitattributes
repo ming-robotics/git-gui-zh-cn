@@ -1,0 +1,7 @@
+* text=auto eol=lf
+# Keep CRLF in both the repository ZIP and the Windows working tree.
+*.cmd -text whitespace=cr-at-eol
+# Tcl continuation lines inside a lookup key can contain a significant space.
+*.msg text eol=lf whitespace=-blank-at-eol
+*.tcl text eol=lf
+*.md text eol=lf
